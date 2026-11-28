@@ -93,7 +93,7 @@
   }
 }
 
-#docs {
+#docs{
   border-right: 1px solid var(--border);
 
   @media (max-width: 1024px) {
@@ -102,18 +102,18 @@
   }
 }
 
-#next-steps ul {
+#next-steps ul{
   list-style: none;
   padding: 0;
   display: flex;
   gap: 8px;
   margin: 32px 0 0;
 
-  .logo {
+  .logo{
     height: 18px;
   }
 
-  a {
+  a{
     color: var(--text-h);
     font-size: 16px;
     border-radius: 6px;
@@ -134,15 +134,15 @@
     }
   }
 
-  @media (max-width: 1024px) {
+  @media(max-width: 1024px) {
     margin-top: 20px;
     flex-wrap: wrap;
     justify-content: center;
 
-    li {
+    li{
       flex: 1 1 calc(50% - 8px);
     }
-    a {
+    a{
       width: 100%;
       justify-content: center;
       box-sizing: border-box;
@@ -150,7 +150,7 @@
   }
 }
 
-#spacer {
+#spacer{
   height: 88px;
   border-top: 1px solid var(--border);
   @media (max-width: 1024px) {
@@ -158,7 +158,7 @@
   }
 }
 
-.ticks {
+.ticks{
   position: relative;
   width: 100%;
 
@@ -170,11 +170,11 @@
     border: 5px solid transparent;
   }
 
-  &::before {
+  &::before{
     left: 0;
     border-left-color: var(--border);
   }
-  &::after {
+  &::after{
     right: 0;
     border-right-color: var(--border);
   }
