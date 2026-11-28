@@ -1,4 +1,4 @@
-.counter {
+.counter{
   font-size: 16px;
   padding: 5px 10px;
   border-radius: 5px;
@@ -8,7 +8,7 @@
   transition: border-color 0.3s;
   margin-bottom: 24px;
 
-  &:hover {
+  &:hover{
     border-color: var(--accent-border);
   }
   &:focus-visible {
@@ -16,7 +16,7 @@
     outline-offset: 2px;
   }
 }
-.hero {
+.hero{
   position: relative;
   .base,
   .framework,
@@ -25,18 +25,18 @@
     margin: 0 auto;
   }
 
-  .base {
+  .base{
     width: 170px;
     position: relative;
     z-index: 0;
   }
 
   .framework,
-  .vite {
+  .vite{
     position: absolute;
   }
 
-  .framework {
+  .framework{
     z-index: 1;
     top: 34px;
     height: 28px;
@@ -44,7 +44,7 @@
       scale(1.4);
   }
 
-  .vite {
+  .vite{
     z-index: 0;
     top: 107px;
     height: 26px;
@@ -54,7 +54,7 @@
   }
 }
 
-#center {
+#center{
   display: flex;
   flex-direction: column;
   gap: 25px;
@@ -68,12 +68,12 @@
   }
 }
 
-#next-steps {
+#next-steps{
   display: flex;
   border-top: 1px solid var(--border);
   text-align: left;
 
-  & > div {
+  &>div{
     flex: 1 1 0;
     padding: 32px;
     @media (max-width: 1024px) {
